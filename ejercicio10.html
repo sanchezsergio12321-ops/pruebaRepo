@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 10</title>
+</head>
+<body>
+
+<script>
+
+let nombre = prompt("Ingrese el nombre del estudiante");
+
+let notas = [];
+
+notas[0] = Number(prompt("Ingrese la nota de Speaking"));
+notas[1] = Number(prompt("Ingrese la nota de Listening"));
+notas[2] = Number(prompt("Ingrese la nota de Reading"));
+notas[3] = Number(prompt("Ingrese la nota de Writing"));
+
+let suma = 0;
+let menor = notas[0];
+
+for (let i = 0; i < 4; i++) {
+    suma = suma + notas[i];
+
+    if (notas[i] < menor) {
+        menor = notas[i];
+    }
+}
+
+let promedio = suma / 4;
+let nivel = "";
+
+if (promedio >= 90) {
+    nivel = "C2 - Maestría";
+} else if (promedio >= 75) {
+    nivel = "C1 - Avanzado";
+} else if (promedio >= 60) {
+    nivel = "B2 - Intermedio alto";
+} else if (promedio >= 45) {
+    nivel = "B1 - Intermedio";
+} else {
+    nivel = "A2 - Básico";
+}
+
+document.write("Nombre: ");
+document.write(nombre);
+document.write("<br>");
+
+document.write("Speaking: ");
+document.write(notas[0]);
+document.write("<br>");
+
+document.write("Listening: ");
+document.write(notas[1]);
+document.write("<br>");
+
+document.write("Reading: ");
+document.write(notas[2]);
+document.write("<br>");
+
+document.write("Writing: ");
+document.write(notas[3]);
+document.write("<br>");
+
+document.write("Nota más baja: ");
+document.write(menor);
+document.write("<br>");
+
+document.write("Promedio: ");
+document.write(promedio);
+document.write("<br>");
+
+document.write("Nivel: ");
+document.write(nivel);
+
+</script>
+
+</body>
+</html>

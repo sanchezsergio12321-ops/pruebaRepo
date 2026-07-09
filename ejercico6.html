@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejercicio 6</title>
+</head>
+<body>
+
+<script>
+
+let compra = Number(prompt("Ingrese el valor de la compra:"));
+let pago = Number(prompt("Ingrese el valor entregado:"));
+
+if (pago < compra) {
+    alert("Dinero insuficiente, faltan $" + (compra - pago).toLocaleString("es-CO"));
+} else if (pago == compra) {
+    alert("No hay cambio");
+} else {
+    let cambio = pago - compra;
+
+    document.write("Valor de la compra: $" + compra.toLocaleString("es-CO") + "<br>");
+    document.write("Valor entregado: $" + pago.toLocaleString("es-CO") + "<br>");
+    document.write("Cambio: $" + cambio.toLocaleString("es-CO"));
+}
+
+</script>
+
+</body>
+</html>
